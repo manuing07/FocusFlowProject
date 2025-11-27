@@ -1,0 +1,15 @@
+#dependencias
+node_modules/
+
+#variables de entorno
+.env
+
+#logs
+*.log
+
+#archivos temporales
+.tmp/
+.cache/
+
+
+
